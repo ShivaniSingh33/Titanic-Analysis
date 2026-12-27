@@ -62,6 +62,8 @@ A Pandas analysis of 891 Titanic passengers, exploring how class, gender, age an
 | 2. Walk | Time every evacuation route | Slowest zone gets faster each drill |
 | 3. Track | Scan passengers at assembly points | Fewer people unaccounted for |
 
+
+
 ## Behind the analysis
 - **Data:** [891 passengers, 12 columns](https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv)
 - **Cleaning:** filled 177 missing ages with the median (28), removed 2 rows without a boarding port, dropped Cabin, Name and Ticket
